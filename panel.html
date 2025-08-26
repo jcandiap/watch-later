@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Watch Later - Saved Tabs</title>
+  <link rel="stylesheet" href="styles/panel.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Watch Later</h1>
+    <div class="stats">
+      <span id="totalTabs">0 saved tabs</span>
+      <span id="totalCategories">0 categories</span>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="controls">
+      <input type="text" class="search-box" id="searchBox" placeholder="Search saved tabs...">
+      
+      <div class="filter-buttons" id="filterButtons">
+        <button class="filter-btn active" data-category="all">All</button>
+      </div>
+
+      <button class="clear-all-btn" id="clearAllBtn">Clear All</button>
+    </div>
+
+    <div class="categories" id="categoriesContainer">
+      <div class="empty-state">
+        <h2>No saved tabs yet</h2>
+        <p>Use the Chrome extension to save tabs you want to watch later.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/panel.js"></script>
+</body>
+</html>
